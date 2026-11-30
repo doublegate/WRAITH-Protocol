@@ -38,7 +38,7 @@ tokio = { version = "1", features = ["full"] }
 
 # File system watching
 notify = "8"
-notify-debouncer-mini = "0.7"
+notify-debouncer-mini = "0.8"
 
 # Database
 rusqlite = { version = "0.40", features = ["bundled"] }
